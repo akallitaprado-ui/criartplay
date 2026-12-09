@@ -1,0 +1,1 @@
+Envie a logo original como `logo.webp` nesta pasta e as fotografias autorizadas das atividades.
