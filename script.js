@@ -1,5 +1,5 @@
 // Insira o WhatsApp oficial com DDI e DDD, somente números.
-const WHATSAPP = '';
+const WHATSAPP = '5519998729444';
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('#nav');
 menu?.addEventListener('click', () => {const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open));});
